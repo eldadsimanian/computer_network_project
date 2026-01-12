@@ -1,0 +1,13 @@
+-- schema.sql
+CREATE TABLE IF NOT EXISTS users(
+      username TEXT PRIMARY KEY,
+  last_seen TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS messages(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  ts TIMESTAMP NOT NULL,
+  sender TEXT NOT NULL,
+  receiver TEXT NOT NULL,
+  content TEXT NOT NULL
+);

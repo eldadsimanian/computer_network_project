@@ -1,0 +1,18 @@
+msg_id,app_protocol,src_port,dst_port,message,timestamp
+1,HTTP,49152,80,GET /index.html HTTP/1.1,0.015
+2,HTTP,80,49152,HTTP/1.1 200 OK (text/html),0.028
+3,HTTP,49152,80,GET /styles/main.css HTTP/1.1,0.041
+4,HTTP,80,49152,HTTP/1.1 200 OK (text/css),0.053
+5,HTTP,49152,80,GET /scripts/app.js HTTP/1.1,0.066
+6,HTTP,80,49152,HTTP/1.1 200 OK (application/javascript),0.081
+7,HTTP,49152,80,GET /images/logo.png HTTP/1.1,0.094
+8,HTTP,80,49152,HTTP/1.1 200 OK (image/png),0.112
+9,HTTP,49152,80,GET /api/v1/products?page=1 HTTP/1.1,0.138
+10,HTTP,80,49152,HTTP/1.1 200 OK (application/json) [{...}],0.165
+11,HTTP,49152,80,"POST /api/v1/cart HTTP/1.1 body={""sku"":""A1"",""qty"":2}",0.194
+12,HTTP,80,49152,"HTTP/1.1 201 Created (application/json) {""ok"":true}",0.226
+13,HTTP,49152,80,GET /api/v1/cart HTTP/1.1,0.261
+14,HTTP,80,49152,"HTTP/1.1 200 OK (application/json) {""items"":[...]}",0.292
+15,HTTP,49152,80,GET /favicon.ico HTTP/1.1,0.317
+16,HTTP,80,49152,HTTP/1.1 404 Not Found,0.339
+ 
