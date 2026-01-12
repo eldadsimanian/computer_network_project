@@ -1,29 +1,54 @@
-# Computer Networks Project
+# 🌐 Computer Networks Project
 
-This repository contains my course project for Computer Networks, divided into two parts.
+A course project for **Computer Networks**, organized into two parts: **Part A** (analysis) and **Part B** (implementation).
 
-## Part A
-Part A focuses on protocol analysis and theoretical aspects of computer networks.  
-It includes:
-- A written report
-- Wireshark capture files
-- A Jupyter Notebook with annotated TCP/IP analysis
-- Input data files used during the experiments
+---
 
-## Part B
-Part B focuses on practical implementation and experimentation with network communication.  
-It includes:
-- A client-server chat application implemented in Python
-- Wireshark captures of the communication
-- A written report describing the design, implementation, and results
+## 📁 Repository Structure
 
-### GUI Description
-As part of Part B, a graphical user interface (GUI) was implemented for the client application.  
-The GUI provides a user-friendly way to interact with the chat system, allowing the user to:
-- Enter connection details
-- Send and receive messages in real time
-- View communication flow clearly without relying on the command line
+| Folder | Description |
+|-------:|-------------|
+| **part_A/** | Report + Wireshark captures + annotated notebook + input files |
+| **part_B/** | Python client-server chat app + GUI + captures + report |
 
-The GUI was designed to improve usability and demonstrate how network applications can be integrated with graphical interfaces on top of socket-based communication.
+---
+
+## ✅ Part A — Protocol Analysis
+
+**Focus:** protocol analysis and theoretical aspects of computer networks.
+
+**Includes:**
+- 📄 Written report  
+- 🦈 Wireshark capture files  
+- 📓 Jupyter Notebook with annotated TCP/IP analysis  
+- 📊 Input data files used during experiments  
+
+📌 *All Part A materials are located under* `part_A/`.
+
+---
+
+## ✅ Part B — Network Application (Python)
+
+**Focus:** practical implementation and experimentation with network communication.
+
+**Includes:**
+- 🧩 Client–server chat application implemented in **Python**
+- 🦈 Wireshark captures of the communication
+- 📄 Report describing the design, implementation, and results
+
+📌 *All Part B materials are located under* `part_B/`.
+
+---
+
+## 🖥️ GUI Overview (Part B)
+
+A graphical user interface (GUI) was implemented for the client application to improve usability and demonstrate how a socket-based network program can be integrated with a visual interface.
+
+**Main capabilities:**
+- 🔌 Enter connection parameters (host/port)
+- 💬 Send and receive messages in real time
+- 👀 View chat flow clearly without relying on the command line
+
+---
 
 
